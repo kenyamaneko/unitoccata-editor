@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""テスト実行結果の JUnit XML から、テスト観点カタログを生成する。
+"""テスト実行結果の JUnit XML から、テストケースカタログを生成する。
 
 テストの命名規約 (keyandnotes-rules testing.md「テストの命名」) に従ったテスト名を、
 グループ (テスト対象の要素) とケース (シナリオ) の階層に復元し、Markdown または HTML で
@@ -29,11 +29,11 @@ UNTAGGED_GROUP_LABEL = "その他"
 
 # テストの無い仕様はカタログに現れないため、「載っていない = 仕様がない」という誤読を防ぐ
 DISCLAIMER = (
-    "本カタログは自動テストのテスト名から生成した「テスト済みの観点」の一覧であり、"
+    "本カタログは自動テストのテスト名から生成した「テスト済みの振る舞い」の一覧であり、"
     "仕様の全量ではない。テストの無い仕様はここに現れない。"
 )
 
-PAGE_TITLE = "UniToccata Editor テスト観点カタログ"
+PAGE_TITLE = "UniToccata Editor テストケースカタログ"
 
 MARKDOWN_INDENT = "  "
 
@@ -329,7 +329,7 @@ def append_group_markdown(lines: list[str], node: GroupNode, depth: int) -> None
 
 
 def render_markdown(sections: list[tuple[str, str, GroupNode]], commit: str | None) -> str:
-    """テスト観点カタログを Markdown で描画する。
+    """テストケースカタログを Markdown で描画する。
 
     Args:
         sections: (カテゴリ, セクション名, グループ木) のリスト。
@@ -386,7 +386,7 @@ def append_group_html(parts: list[str], node: GroupNode, *, key=None) -> None:
 
 
 def render_html(sections: list[tuple[str, str, GroupNode]], commit: str | None) -> str:
-    """テスト観点カタログを単一ファイルの HTML ページとして描画する。
+    """テストケースカタログを単一ファイルの HTML ページとして描画する。
 
     Args:
         sections: (カテゴリ, セクション名, グループ木) のリスト。
@@ -462,7 +462,7 @@ def main(argv: list[str] | None = None) -> None:
     Args:
         argv: コマンドライン引数。None なら sys.argv を使う。
     """
-    parser = argparse.ArgumentParser(description="JUnit XML からテスト観点カタログを生成する")
+    parser = argparse.ArgumentParser(description="JUnit XML からテストケースカタログを生成する")
     parser.add_argument(
         "--section",
         action="append",

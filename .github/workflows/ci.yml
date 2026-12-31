@@ -105,7 +105,7 @@ jobs:
           name: coverage
           path: coverage
           retention-days: 1
-      # 同一 run 内でテスト観点カタログを組むためだけに使うので保持は最短にする。
+      # 同一 run 内でテストケースカタログを組むためだけに使うので保持は最短にする。
       - name: JUnit XML を保存する
         uses: actions/upload-artifact@v7
         with:
@@ -138,7 +138,7 @@ jobs:
         run: npx playwright install --with-deps chromium
       - name: E2E テストを実行する
         run: npm run test:e2e
-      # 同一 run 内でテスト観点カタログを組むためだけに使うので保持は最短にする。
+      # 同一 run 内でテストケースカタログを組むためだけに使うので保持は最短にする。
       - name: JUnit XML を保存する
         uses: actions/upload-artifact@v7
         with:

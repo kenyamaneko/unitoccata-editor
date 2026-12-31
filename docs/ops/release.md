@@ -14,7 +14,7 @@ main へマージ (プッシュ) すると、GitHub Actions の「Deploy to Dev�
 2. **「Firebase Hosting を dev へデプロイ」**：「CI」と「バージョンの判定」が成功したあとに、ビルドして `npx firebase-tools deploy --only hosting` を実行する
 3. **「デプロイ後のスモークテスト (dev)」**：デプロイが成功したあとに実行する
 
-「テスト観点カタログとカバレッジを GitHub Pages へ公開する」は、「CI」が成功したあとに、デプロイと並行して動く。
+「テストケースカタログとカバレッジを GitHub Pages へ公開する」は、「CI」が成功したあとに、デプロイと並行して動く。
 
 押さえておく挙動は次のとおり。
 
