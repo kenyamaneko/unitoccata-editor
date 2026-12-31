@@ -14,7 +14,8 @@ UniToccata の譜面を編集する Web アプリ。
 | データベース | Cloud Firestore |
 | ストレージ | Cloud Storage |
 | 認証 | Firebase Authentication |
-| インフラ | Firebase Hosting, Google Cloud, Terraform |
+| インフラ | Firebase Hosting, Google Cloud |
+| IaC | Terraform |
 | CI/CD | GitHub Actions |
 | テスト | Vitest, Testing Library, msw, @firebase/rules-unit-testing, Playwright |
 | 開発ツール | Vite |
