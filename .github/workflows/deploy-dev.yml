@@ -98,9 +98,9 @@ jobs:
           SMOKE_FIREBASE_STORAGE_BUCKET: ${{ vars.FIREBASE_STORAGE_BUCKET }}
         run: npm run test:smoke
 
-  # テスト観点カタログ・カバレッジはマージ時点の状態として公開する (テストが走るのはこのマージ実行のみ)
+  # テストケースカタログ・カバレッジはマージ時点の状態として公開する (テストが走るのはこのマージ実行のみ)
   publish-reports:
-    name: テスト観点カタログとカバレッジを GitHub Pages へ公開する
+    name: テストケースカタログとカバレッジを GitHub Pages へ公開する
     needs: test
     runs-on: ubicloud-standard-2
     timeout-minutes: 5
@@ -124,7 +124,7 @@ jobs:
           pattern: junit-*
           path: junit-artifacts
       # カバレッジページとは別ページにするため、既存 URL に影響しないルート直下に生成する。
-      - name: テスト観点カタログを生成する
+      - name: テストケースカタログを生成する
         run: |
           mkdir -p _site
           python scripts/generate_behavior_catalog.py \

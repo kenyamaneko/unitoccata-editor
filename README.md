@@ -19,7 +19,7 @@ UniToccata の譜面を編集する Web アプリ。
 | [セットアップ](docs/setup.md)                                                 | 開発サーバーの起動、コマンド、クラウド保存の設定、エミュレータの使い方                                    |
 | [用語集](docs/glossary.md)                                                    | 譜面のドメイン用語と、コードで使う語                                                                      |
 | [リリース手順](docs/ops/release.md)                                           | dev への反映、prod へのリリース、デプロイ後の確認                                                         |
-| [テスト観点カタログ](https://kenyamaneko.github.io/unitoccata-editor/)        | テスト名から自動生成した、テスト済みの観点の一覧。単体・画面・結合テストと E2E を掲載 (main の CI が更新) |
+| [テストケースカタログ](https://kenyamaneko.github.io/unitoccata-editor/)        | テスト名から自動生成した、テスト済みの振る舞いの一覧。単体・画面・結合テストと E2E を掲載 (main の CI が更新) |
 | [テストカバレッジ](https://kenyamaneko.github.io/unitoccata-editor/coverage/) | テストのカバレッジレポート (main の CI が更新)                                                            |
 
 ## ディレクトリ構成
@@ -38,7 +38,7 @@ UniToccata の譜面を編集する Web アプリ。
 ├── smoke/            # デプロイ後のスモークテスト (デプロイ済みの URL を開いて、エディタ画面とバージョンを確かめ、本物の Google のログイン画面と Firebase に実際につながることを確かめる)
 ├── docs/             # 用語集
 ├── rules/            # リポ固有のルール
-├── scripts/          # テスト名からテスト観点カタログを生成するスクリプト
+├── scripts/          # テスト名からテストケースカタログを生成するスクリプト
 ├── terraform/        # Google Cloud、Firebase、GitHub の環境変数の定義
 ├── firebase.json     # Firebase Hosting、エミュレータの設定
 └── storage.rules     # Cloud Storage の規則 (Terraform が各環境へ反映する)
